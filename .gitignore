@@ -1,0 +1,10 @@
+# Playwright MCP artefakti
+.playwright-mcp/
+
+# Test screenshotovi
+desktop-*.png
+mobile-*.png
+
+# Sistem
+.DS_Store
+Thumbs.db
